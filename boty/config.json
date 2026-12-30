@@ -1,0 +1,11 @@
+{
+  "host": "minestar.gg", "port": 25565, "version": "1.21.11", "auth": "offline",
+  "boty": [
+    {"nick": "BotNick1", "haslo": "ZMIEN"},
+    {"nick": "BotNick2", "haslo": "ZMIEN"},
+    {"nick": "BotNick3", "haslo": "ZMIEN"}
+  ],
+  "komendyWejscia": ["/ch skypvp1"],
+  "sojusznicy": ["nexo_341"],
+  "dystansUcieczki": 7
+}
